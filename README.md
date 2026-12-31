@@ -1,28 +1,27 @@
-# Akhil Saroop
+![Akhil Saroop — BSc Information Technology, software development and AI integration](assets/banner.svg)
 
-**Software developer · Python, Django & AI integration**
+I’m **Akhil**, a software developer from KwaZulu-Natal, South Africa. I build Python and Django applications that give people control over their data and the AI tools they use.
 
-I’m a BSc Information Technology graduate from KwaZulu-Natal, South Africa. I build web applications and work on the details that make them reliable, from restoring a saved project to checking what gets sent to an AI provider.
+## Featured project
 
-## Featured project · Convertor4U
+[![Convertor4U Connect Studio — example project workflow](assets/studio.svg)](https://convertor4u.com/)
 
-[**Open Connect Studio**](https://convertor4u.com/) · [Explore the source code](https://github.com/akhilsaroop100-maker/-convertor4u)
+**[Open Connect Studio ↗](https://convertor4u.com/connect/)**　 ·　 [Source code](https://github.com/akhilsaroop100-maker/-convertor4u)　 ·　 [Project guide](https://convertor4u.com/guide/)
 
-Connect Studio helps people switch AI assistants without having to explain their project all over again. It breaks a writing, research or software brief into tasks and carries approved answers into the next prompt.
+I built Connect Studio so people can switch AI assistants without explaining their project all over again. It turns a brief into tasks, checks free model availability and carries approved answers into the next prompt. Users can review what they share and export a portable JSON backup.
 
-- **Model selection** prioritises local models and checks free OpenRouter availability before cloud requests.
-- **Prompt review** lets users inspect the context they’re sharing or copy a prompt into their own ChatGPT or Claude account.
-- **Project recovery** uses browser storage and portable JSON backups so users can resume work on another device.
+**Release checks**　 43 Django tests passed. I also used Playwright to test draft recovery, prompt transfers and project imports in Chrome.
 
-I deployed Connect Studio on Render. All 43 Django tests passed, and I used Playwright to check that drafts survive a page reload and that exported projects reopen correctly.
+## Technical toolkit
 
-## Technical focus
+![Development with Python, Django, JavaScript and PostgreSQL. AI integration with Ollama, OpenRouter and REST APIs. Testing with Playwright and Django. Deployment with GitHub, Render, Gunicorn and WhiteNoise.](assets/toolkit.svg)
 
-| Area | Tools and techniques |
-| --- | --- |
-| Application development | Python, Django, PostgreSQL, JavaScript, HTML, CSS |
-| AI integration | OpenRouter, Ollama, REST APIs, prompt design |
-| Testing and debugging | Django test framework, Playwright, regression testing |
-| Deployment and security | Git, GitHub, Render, Gunicorn, WhiteNoise, HTTPS, Content Security Policy |
+## GitHub activity
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/akhil-saroop-aa03003a5/)
+![Daily GitHub contribution counts with a decorative animated trail](https://raw.githubusercontent.com/akhilsaroop100-maker/akhilsaroop100-maker/profile-activity/activity.svg)
+
+<sub>Updated weekly from GitHub’s contribution calendar. [How the chart works](scripts/activity.py)</sub>
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/akhil-saroop-aa03003a5/)　 /　 [Convertor4U](https://convertor4u.com/)　 /　 [Source code](https://github.com/akhilsaroop100-maker/-convertor4u)
