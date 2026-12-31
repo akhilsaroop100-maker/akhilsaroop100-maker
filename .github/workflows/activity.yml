@@ -1,0 +1,35 @@
+name: Refresh public activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * 1'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/activity.yml', 'scripts/activity.py']
+permissions:
+  contents: write
+concurrency: refresh-profile
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Draw the public contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/activity.py
+      - name: Publish only the graphic to the activity branch
+        run: |
+          set -eu
+          mv activity.svg "$RUNNER_TEMP/activity.svg"
+          git switch --track origin/profile-activity
+          cp "$RUNNER_TEMP/activity.svg" activity.svg
+          git add activity.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public activity chart"
+          git push origin HEAD:profile-activity
